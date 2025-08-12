@@ -1,0 +1,14 @@
+{
+    "manifest_version": 3,
+    "name": "German Bionic Reading",
+    "version": "3.0",
+    "description": "Transforms German text into a bionic reading style by bolding parts of the words.",
+    "content_scripts": [
+      {
+        "matches": ["<all_urls>"],
+        "js": ["bionicReading_prefix_and_bionic.js"],
+        "run_at": "document_idle"
+      }
+    ]
+  }
+  
